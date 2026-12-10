@@ -3,7 +3,7 @@ const surpriseMessage = document.getElementById("surprise-message");
 const confettiContainer = document.getElementById("confetti-container");
 
 surpriseBtn.onclick = function () {
-  surpriseMessage.textContent = "🎉 Happy Birthday Anuska! Keep shining! 🌟";
+  surpriseMessage.textContent = "🎉 Happy Birthday Babeee! Keep shining! 🌟";
 
   // Create confetti
   for (let i = 0; i < 100; i++) {
